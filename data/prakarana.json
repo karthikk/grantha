@@ -96,7 +96,10 @@
       "dev": "रामगीता",
       "en": "Rama Gita",
       "alias": ["ramagitaa"],
-      "group": "अन्ये"
+      "group": "अन्ये",
+      "playlists": [
+        { "batch": "dhanyosi", "list": "PLIkLOBJr-Mf4" }
+      ]
     },
     {
       "file": "ashtavakragita",
